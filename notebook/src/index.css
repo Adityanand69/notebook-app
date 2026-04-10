@@ -1,0 +1,48 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #f5f5f0; color: #1a1a18; }
+
+.auth-container { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.auth-card { background: white; border-radius: 16px; border: 1px solid #e0ddd6; padding: 2.5rem; width: 100%; max-width: 420px; }
+.auth-header { text-align: center; margin-bottom: 2rem; }
+.auth-header h1 { font-size: 28px; font-weight: 500; margin-bottom: 0.5rem; }
+.auth-header p { color: #6b6b68; font-size: 15px; }
+.form-group { margin-bottom: 1.25rem; }
+.form-group label { display: block; font-size: 13px; font-weight: 500; color: #3d3d3a; margin-bottom: 6px; }
+.form-group input, .form-group textarea { width: 100%; padding: 10px 14px; border: 1px solid #dddad2; border-radius: 8px; font-size: 14px; background: #fafaf8; transition: border 0.2s; outline: none; }
+.form-group input:focus, .form-group textarea:focus { border-color: #378ADD; background: white; }
+.btn-primary { width: 100%; padding: 11px; background: #378ADD; color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: 500; cursor: pointer; transition: background 0.2s; }
+.btn-primary:hover { background: #185FA5; }
+.btn-primary:disabled { background: #aac4e0; cursor: not-allowed; }
+.error-msg { color: #A32D2D; font-size: 13px; background: #FCEBEB; padding: 8px 12px; border-radius: 6px; margin-bottom: 1rem; }
+.auth-footer { text-align: center; margin-top: 1.5rem; font-size: 14px; color: #6b6b68; }
+.auth-footer a { color: #378ADD; text-decoration: none; font-weight: 500; }
+
+.dashboard { min-height: 100vh; background: #f5f5f0; }
+.dash-header { background: white; border-bottom: 1px solid #e0ddd6; padding: 0 2rem; height: 60px; display: flex; align-items: center; justify-content: space-between; }
+.dash-logo { font-size: 20px; font-weight: 500; }
+.dash-user { display: flex; align-items: center; gap: 1rem; font-size: 14px; color: #6b6b68; }
+.btn-logout { padding: 6px 14px; border: 1px solid #dddad2; border-radius: 6px; background: white; cursor: pointer; font-size: 13px; }
+.btn-logout:hover { background: #f5f5f0; }
+.dash-main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
+.dash-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; }
+.dash-top h2 { font-size: 20px; font-weight: 500; }
+.dash-top .btn-primary { width: auto; padding: 9px 20px; }
+.entry-form-card { background: white; border-radius: 12px; border: 1px solid #e0ddd6; padding: 1.5rem; margin-bottom: 1.5rem; }
+.entry-form-card h3 { font-size: 16px; font-weight: 500; margin-bottom: 1.25rem; }
+.mood-selector { display: flex; flex-wrap: wrap; gap: 8px; }
+.mood-btn { padding: 6px 14px; border: 1px solid #dddad2; border-radius: 20px; background: white; cursor: pointer; font-size: 13px; transition: all 0.15s; }
+.mood-btn.active { background: #E6F1FB; border-color: #378ADD; color: #185FA5; font-weight: 500; }
+.entries-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.entry-card { background: white; border-radius: 12px; border: 1px solid #e0ddd6; padding: 1.25rem; }
+.entry-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; gap: 8px; }
+.entry-card-header h3 { font-size: 15px; font-weight: 500; }
+.mood-badge { font-size: 12px; background: #EAF3DE; color: #3B6D11; padding: 3px 10px; border-radius: 12px; white-space: nowrap; }
+.entry-content { font-size: 14px; color: #4a4a48; line-height: 1.6; margin-bottom: 1rem; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.entry-footer { display: flex; justify-content: space-between; align-items: center; }
+.entry-date { font-size: 12px; color: #9a9a96; }
+.btn-delete { font-size: 12px; color: #A32D2D; background: none; border: none; cursor: pointer; padding: 4px 8px; border-radius: 4px; }
+.btn-delete:hover { background: #FCEBEB; }
+.empty-state { text-align: center; padding: 4rem 1rem; color: #9a9a96; }
+.empty-state p { margin-bottom: 0.5rem; }
+.loading-text { text-align: center; padding: 2rem; color: #9a9a96; }
+.loading-screen { display: flex; align-items: center; justify-content: center; min-height: 100vh; font-size: 16px; color: #9a9a96; }
